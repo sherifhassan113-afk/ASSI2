@@ -29,8 +29,9 @@ Compiling a simple C program and inspecting its shared libraries using `ldd`.
 - `file1.c`
 - `file2.c`
 - `simpleprogram.c`
-- `Makefile`
+- `makefile`
 - `ans.txt`
+- `LICENSE`
 
 ## Compilation
 
@@ -50,3 +51,26 @@ make clean
 - Ubuntu Linux
 - GCC Compiler
 - GNU Make
+
+## Usage
+
+After running `make`, run:
+
+```bash
+./process_creation
+./output_program
+./simpleprogram
+```
+
+Expected output:
+- `process_creation` prints the parent PID and child PID.
+- `output_program` prints "Hello from the modified file1!"
+- `simpleprogram` prints "This is a simple program."
+
+## License
+
+MIT License, see the LICENSE file.
+
+## Author
+
+Sherif Hassan

@@ -1,0 +1,26 @@
+Exercise 1: Using fork()
+You write a C program that calls fork(). This creates a duplicate process (the child).
+The program checks the return value: if it's 0, it's the child; if it's greater than 0, it's the parent. Each prints its own PID.
+
+Exercise 2: Starting Processes in the Background
+You run sleep 300 & — the & tells the shell to run it in the background so you get your prompt back immediately.
+Then jobs shows you the background jobs you've started.
+
+Exercise 3: Stopping Processes
+You use ps aux | grep sleep to find the PID of your sleep process. Then kill <PID> sends it a signal to terminate it.
+You check again with ps to confirm it's gone.
+
+Exercise 4: Pausing and Resuming a Process
+kill -STOP <PID> pauses a running process (suspends it). kill -CONT <PID> resumes it.
+It's like hitting pause and play on a process.
+
+Exercise 5: Role of the Linker
+You write two separate C files: one defines a hello() function, the other calls it.
+You compile them together with gcc file1.c file2.c -o output_program.
+The linker's job is to connect the call in file2 to the definition in file1.
+If you modify one file, you must recompile so the linker can re-link the updated object code into the final executable.
+
+Exercise 6: Role of the Loader
+You write a simple C program that prints text, compile it, then run ldd simple_program.
+This shows which shared libraries (like libc.so) the loader will load into memory when the program starts.
+The loader is what takes the executable file and brings it into memory to run, pulling in any dynamic libraries it needs.

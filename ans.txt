@@ -24,3 +24,8 @@ Exercise 6: Role of the Loader
 You write a simple C program that prints text, compile it, then run ldd simple_program.
 This shows which shared libraries (like libc.so) the loader will load into memory when the program starts.
 The loader is what takes the executable file and brings it into memory to run, pulling in any dynamic libraries it needs.
+
+
+Linker: It acts like a glue, combining all your compiled code files together into one single executable program.
+Loader: It acts like a delivery truck, taking that finished program from your hard drive and putting it into the computer's memory (RAM) so it can actually run.
+
